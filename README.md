@@ -24,7 +24,6 @@ After scheduling, the following metrics are calculated:
 	•	Average Waiting Time
 	•	Average Turnaround Time
 
-⸻
  Algorithms Implemented
 
 1. FCFS
@@ -60,12 +59,8 @@ Key Insight
 	•	Priority Scheduling favors urgent processes.
 	•	FCFS is simple but inefficient for mixed workloads.
 
-
-
-
  # Part 2: Real-World Scheduling – Hospital Emergency Room
-
- Scenario Description
+ Description
 This section applies scheduling algorithms to a hospital emergency room model.
 Each patient has:
 	•	Arrival Time
@@ -73,43 +68,36 @@ Each patient has:
 	•	Urgency Level (1–5, where 5 is most urgent)
 The goal is to determine which scheduling algorithm provides the most efficient and fair patient handling.
 
-⸻
  Algorithms Applied
 	•	FCFS → Patients treated in arrival order
 	•	SJF → Shortest treatment time first
 	•	Priority Scheduling → Most urgent patients first
 	•	Round Robin → Time-based fair rotation
 
-⸻
  Evaluation Criteria
 	•	Patient Waiting Time
 	•	Total Treatment Completion Time
 	•	Fairness
 	•	Practical Medical Suitability
 
-⸻
  Observations
 	•	Priority Scheduling is most suitable for emergency medical systems.
 	•	SJF improves efficiency but may delay critical patients.
 	•	FCFS is fair but medically inefficient.
 	•	Round Robin ensures fairness but is not ideal for critical triage systems.
-
-⸻
+	
  Learnings
 	•	Scheduling algorithms directly impact system efficiency.
 	•	There is always a trade-off between fairness and performance.
 	•	Real-world systems often require priority-based models.
 	•	Operating System concepts extend beyond computing into healthcare and resource management.
-
-⸻
+	
  Technologies Used
 	•	Operating System Concept's
 	•	Algorithm Analysis
-⸻
 
 Learning Conclusion
 This project bridges theoretical Operating System scheduling concepts with real-world problem-solving.
-
 While SJF optimizes performance in CPU systems, Priority Scheduling proves more suitable in real-world emergency scenarios where urgency outweighs efficiency.
 
 
